@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Mohamed Dewidar 👋</h1>
-<p align="center"><b>CS student building practical tools, from C programs to trading automation.</b><br>📍 Kuala Lumpur, Malaysia</p>
+<p align="center"><b>CS student building software, from low-level C and assembly to Python, Java and AI.</b><br>📍 Kuala Lumpur, Malaysia</p>
 
 <p align="center">
   <a href="https://moody-rohy.github.io"><img src="https://img.shields.io/badge/Portfolio-moody--rohy.github.io-4ade80?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
@@ -11,7 +11,7 @@
 
 ### About me
 
-I'm a Computer Science student at Asia Pacific University (APU), graduating in 2028. I build tools that actually get used, from C and Python programs to Java apps, and I'm into automation, AI and market data. I'm open to freelance work, internships and part-time developer roles.
+I'm a Computer Science student at Asia Pacific University (APU), graduating in 2028. I like turning ideas into working software, from a hospital system in C to an AI chatbot. I also have experience in markets and investing. I'm open to freelance work, internships and part-time developer roles.
 
 ### Tech stack
 
@@ -21,7 +21,6 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Assembly](https://img.shields.io/badge/x86--64_Assembly-654FF0?style=flat-square&logo=assemblyscript&logoColor=white)
-![Pine Script](https://img.shields.io/badge/Pine_Script-131722?style=flat-square&logo=tradingview&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -41,6 +40,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![SAP S/4HANA](https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![Botpress](https://img.shields.io/badge/Botpress-6C47FF?style=flat-square&logoColor=white)
 
 ### Featured projects
 
@@ -48,8 +48,9 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 |---|---|---|
 | Hospital Management System | Team project. I built the Patient module: bookings, payments, complaints | C |
 | FixIT AI Chatbot | Support chatbot mixing rule-based knowledge with OpenAI | Botpress · OpenAI |
-| Custom TradingView indicators | Pine Script v6 indicators + a port to FXReplay's JS engine | Pine Script · JS |
 | Assembly Shape Generator | Team project: shape generator in x86-64 assembly | NASM |
+| SAP S/4HANA procurement cases | Materials Management processes for the Global Bike case company | SAP S/4HANA |
+| Systems Analysis & Design case study | Requirements analysis and system models for a retail business | UML |
 | [Portfolio site](https://github.com/moody-rohy/moody-rohy.github.io) | This portfolio, responsive and framework-free | HTML · CSS · JS |
 
 ### GitHub stats
@@ -61,8 +62,8 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 
 ### Currently
 
-- 📚 **Learning:** Java OOP, data analysis with Python, system & network administration
-- 🔨 **Building:** trading and market-data tools, this portfolio
+- 📚 **Learning:** Java OOP, data analysis with Python, system & network administration, SAP ERP
+- 🔨 **Building:** this portfolio, and putting my university projects on GitHub
 - 💼 **Open to:** freelance and project-based work, internships, part-time developer roles
 
 <p align="center"><i>The quickest way to reach me is <a href="mailto:moody.dewidar@gmail.com">moody.dewidar@gmail.com</a>.</i></p>
