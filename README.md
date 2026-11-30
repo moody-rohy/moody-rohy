@@ -20,6 +20,8 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Assembly](https://img.shields.io/badge/x86--64_Assembly-654FF0?style=flat-square&logo=assemblyscript&logoColor=white)
+![Pine Script](https://img.shields.io/badge/Pine_Script-131722?style=flat-square&logo=tradingview&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -44,9 +46,11 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 
 | Project | What it is | Tech |
 |---|---|---|
-| [Portfolio site](https://github.com/moody-rohy/moody-rohy.github.io) | My personal site, responsive and dark/light themed, no frameworks | HTML · CSS · JS |
-| Trading tools *(coming soon)* | Scripts for pulling and analysing market data | Python |
-| Java OOP apps *(coming soon)* | Object-oriented projects from this semester | Java |
+| Hospital Management System | Team project. I built the Patient module: bookings, payments, complaints | C |
+| FixIT AI Chatbot | Support chatbot mixing rule-based knowledge with OpenAI | Botpress · OpenAI |
+| Custom TradingView indicators | Pine Script v6 indicators + a port to FXReplay's JS engine | Pine Script · JS |
+| Assembly Shape Generator | Team project: shape generator in x86-64 assembly | NASM |
+| [Portfolio site](https://github.com/moody-rohy/moody-rohy.github.io) | This portfolio, responsive and framework-free | HTML · CSS · JS |
 
 ### GitHub stats
 
