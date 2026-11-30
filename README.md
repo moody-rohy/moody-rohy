@@ -1,0 +1,64 @@
+<h1 align="center">Hi, I'm Mohamed Dewidar 👋</h1>
+<p align="center"><b>CS student building practical tools, from C programs to trading automation.</b><br>📍 Kuala Lumpur, Malaysia</p>
+
+<p align="center">
+  <a href="https://moody-rohy.github.io"><img src="https://img.shields.io/badge/Portfolio-moody--rohy.github.io-4ade80?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mohammed-dewidar-913038414"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:moody.dewidar@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+---
+
+### About me
+
+I'm a Computer Science student at Asia Pacific University (APU), graduating in 2028. I build tools that actually get used, from C and Python programs to Java apps, and I'm into automation, AI and market data. I'm open to freelance work, internships and part-time developer roles.
+
+### Tech stack
+
+**Languages**
+<br>
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Tools**
+<br>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+
+**Platforms**
+<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![SAP S/4HANA](https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+
+### Featured projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [Portfolio site](https://github.com/moody-rohy/moody-rohy.github.io) | My personal site, responsive and dark/light themed, no frameworks | HTML · CSS · JS |
+| Trading tools *(coming soon)* | Scripts for pulling and analysing market data | Python |
+| Java OOP apps *(coming soon)* | Object-oriented projects from this semester | Java |
+
+### GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=moody-rohy&show_icons=true&hide_border=true&theme=transparent&title_color=4ade80&icon_color=4ade80&text_color=8b949e" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moody-rohy&layout=compact&hide_border=true&theme=transparent&title_color=4ade80&text_color=8b949e" alt="Top languages">
+</p>
+
+### Currently
+
+- 📚 **Learning:** Java OOP, data analysis with Python, system & network administration
+- 🔨 **Building:** trading and market-data tools, this portfolio
+- 💼 **Open to:** freelance and project-based work, internships, part-time developer roles
+
+<p align="center"><i>The quickest way to reach me is <a href="mailto:moody.dewidar@gmail.com">moody.dewidar@gmail.com</a>.</i></p>
