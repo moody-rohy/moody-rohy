@@ -25,6 +25,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Tools**
 <br>
@@ -34,6 +35,9 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 **Platforms**
 <br>
@@ -46,6 +50,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 
 | Project | What it is | Tech |
 |---|---|---|
+| [OrderBot](https://github.com/moody-rohy/orderbot) · [live](https://orderbot-phi.vercel.app) | Solo product: Telegram ordering bot for Malaysian food shops (EN/BM) with a live order dashboard, multi-tenant | Next.js · TypeScript · Supabase · Telegram |
 | [SlideCram](https://github.com/moody-rohy/slidecram) · [live](https://slidecram.vercel.app) | Solo AI app: lecture slides → exam flashcards with RAG over pgvector, Cram/Anki export | Next.js · TypeScript · Gemini API · pgvector |
 | Hospital Management System | Team project. I built the Patient module: bookings, payments, complaints | C |
 | FixIT AI Chatbot | Support chatbot mixing rule-based knowledge with OpenAI | Botpress · OpenAI |
@@ -64,7 +69,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 ### Currently
 
 - 📚 **Learning:** Java OOP, data analysis with Python, system & network administration, SAP ERP
-- 🔨 **Building:** [SlideCram](https://slidecram.vercel.app), an AI study tool, and putting my university projects on GitHub
+- 🔨 **Building:** [OrderBot](https://orderbot-phi.vercel.app), a chat ordering bot for local food shops, and [SlideCram](https://slidecram.vercel.app), an AI study tool
 - 💼 **Open to:** freelance and project-based work, internships, part-time developer roles
 
 <p align="center"><i>The quickest way to reach me is <a href="mailto:moody.dewidar@gmail.com">moody.dewidar@gmail.com</a>.</i></p>
