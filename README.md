@@ -51,7 +51,8 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 | Project | What it is | Tech |
 |---|---|---|
 | [OrderBot](https://github.com/moody-rohy/orderbot) · [live](https://orderbot-phi.vercel.app) | Solo product: Telegram ordering bot for Malaysian food shops (EN/BM) with a live order dashboard, multi-tenant | Next.js · TypeScript · Supabase · Telegram |
-| [SlideCram](https://github.com/moody-rohy/slidecram) · [live](https://slidecram.vercel.app) | Solo AI app: lecture slides → exam flashcards with RAG over pgvector, Cram/Anki export | Next.js · TypeScript · Gemini API · pgvector |
+| [SlideCram](https://github.com/moody-rohy/slidecram) · [live](https://slidecram.vercel.app) | Solo AI app: lecture slides → exam flashcards with RAG over pgvector, spaced repetition, Anki/Quizlet export | Next.js · TypeScript · Gemini API · pgvector |
+| Barbershop booking website · [live demo](https://barbershop-booking-sand.vercel.app) | Online booking + owner admin panel for appointment businesses; Postgres blocks double bookings | Next.js · Supabase · Tailwind |
 | Hospital Management System | Team project. I built the Patient module: bookings, payments, complaints | C |
 | FixIT AI Chatbot | Support chatbot mixing rule-based knowledge with OpenAI | Botpress · OpenAI |
 | Assembly Shape Generator | Team project: shape generator in x86-64 assembly | NASM |
