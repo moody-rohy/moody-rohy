@@ -46,6 +46,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 
 | Project | What it is | Tech |
 |---|---|---|
+| [SlideCram](https://github.com/moody-rohy/slidecram) · [live](https://slidecram.vercel.app) | Solo AI app: lecture slides → exam flashcards with RAG over pgvector, Cram/Anki export | Next.js · TypeScript · Gemini API · pgvector |
 | Hospital Management System | Team project. I built the Patient module: bookings, payments, complaints | C |
 | FixIT AI Chatbot | Support chatbot mixing rule-based knowledge with OpenAI | Botpress · OpenAI |
 | Assembly Shape Generator | Team project: shape generator in x86-64 assembly | NASM |
@@ -63,7 +64,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 ### Currently
 
 - 📚 **Learning:** Java OOP, data analysis with Python, system & network administration, SAP ERP
-- 🔨 **Building:** this portfolio, and putting my university projects on GitHub
+- 🔨 **Building:** [SlideCram](https://slidecram.vercel.app), an AI study tool, and putting my university projects on GitHub
 - 💼 **Open to:** freelance and project-based work, internships, part-time developer roles
 
 <p align="center"><i>The quickest way to reach me is <a href="mailto:moody.dewidar@gmail.com">moody.dewidar@gmail.com</a>.</i></p>
