@@ -60,6 +60,23 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 | Systems Analysis & Design case study | Requirements analysis and system models for a retail business | UML |
 | [Portfolio site](https://github.com/moody-rohy/moody-rohy.github.io) | This portfolio, responsive and framework-free | HTML · CSS · JS |
 
+### Certifications
+
+Claude Academy (Anthropic), December 2026. Click a badge to verify it.
+
+<p>
+  <a href="https://academy.claude.com/verify/e3272b215efcb320da6a2cab1f39ffbe"><img src="certifications/claude-code-101.png" width="180" alt="Claude Code 101"></a>
+  <a href="https://academy.claude.com/verify/10ca9070615ceb56f2cbe2cd7aaeaf5c"><img src="certifications/claude-code-in-action.png" width="180" alt="Claude Code in action"></a>
+  <a href="https://academy.claude.com/verify/ce720c88d48c117f88942a9ada3a8610"><img src="certifications/introduction-to-mcp.png" width="180" alt="Introduction to Model Context Protocol"></a>
+  <a href="https://academy.claude.com/verify/56846edff1b970904fb7784625d15917"><img src="certifications/introduction-to-evals.png" width="180" alt="Introduction to evals"></a>
+  <a href="https://academy.claude.com/verify/6c26a23c0292269364bb66406425cbde"><img src="certifications/human-agent-teams.png" width="180" alt="Building effective human-agent teams"></a>
+</p>
+
+- **Claude Code 101** and **Claude Code in action**: using Claude Code day to day, from setup to long unattended runs with hooks and CI
+- **Introduction to Model Context Protocol**: building MCP servers and clients in Python
+- **Introduction to evals**: testing prompts with real cases, code checks and LLM judges
+- **Building effective human-agent teams**: working with a shared AI agent as a team
+
 ### GitHub stats
 
 <p align="center">
