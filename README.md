@@ -70,12 +70,22 @@ Claude Academy (Anthropic), December 2026. Click a badge to verify it.
   <a href="https://academy.claude.com/verify/ce720c88d48c117f88942a9ada3a8610"><img src="certifications/introduction-to-mcp.png" width="180" alt="Introduction to Model Context Protocol"></a>
   <a href="https://academy.claude.com/verify/56846edff1b970904fb7784625d15917"><img src="certifications/introduction-to-evals.png" width="180" alt="Introduction to evals"></a>
   <a href="https://academy.claude.com/verify/6c26a23c0292269364bb66406425cbde"><img src="certifications/human-agent-teams.png" width="180" alt="Building effective human-agent teams"></a>
+  <a href="https://academy.claude.com/verify/1372142e49f2594f16ae46a7c252d8fb"><img src="certifications/claude-platform-101.png" width="180" alt="Claude Platform 101"></a>
+  <a href="https://academy.claude.com/verify/178c6afaeb6d969c15f29202b2e64e6a"><img src="certifications/tool-use-messages-api.png" width="180" alt="Tool use with the Messages API"></a>
+  <a href="https://academy.claude.com/verify/db69c4026e4e43a63eca3e50c8d23d8a"><img src="certifications/mcp-advanced-topics.png" width="180" alt="Model Context Protocol: Advanced topics"></a>
+  <a href="https://academy.claude.com/verify/6bbac0c089010d448a053985b7faf9f1"><img src="certifications/building-with-the-claude-api.png" width="180" alt="Building with the Claude API"></a>
+  <a href="https://academy.claude.com/verify/f4a98f2d7e46cb698445f49d357f0ede"><img src="certifications/claude-101.png" width="180" alt="Claude 101"></a>
+  <a href="https://academy.claude.com/verify/78c633613efab8d168c83db388ac9318"><img src="certifications/ai-fluency-framework-foundations.png" width="180" alt="AI Fluency: Framework and foundations"></a>
 </p>
 
 - **Claude Code 101** and **Claude Code in action**: using Claude Code day to day, from setup to long unattended runs with hooks and CI
 - **Introduction to Model Context Protocol**: building MCP servers and clients in Python
 - **Introduction to evals**: testing prompts with real cases, code checks and LLM judges
 - **Building effective human-agent teams**: working with a shared AI agent as a team
+- **Building with the Claude API** and **Claude Platform 101**: calling the API, prompt evals, caching, agents and workflows
+- **Tool use with the Messages API**: designing tools Claude calls reliably, strict schemas, streaming and cutting the cost of tool-heavy runs
+- **Model Context Protocol: Advanced topics**: sampling, roots, notifications and the stdio and StreamableHTTP transports
+- **Claude 101** and **AI Fluency: Framework and foundations**: using Claude well day to day, and the 4D framework for working with AI responsibly
 
 ### GitHub stats
 
