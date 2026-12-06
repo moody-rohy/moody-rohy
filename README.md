@@ -1,5 +1,4 @@
-<h1 align="center">Hi, I'm Mohamed Dewidar 👋</h1>
-<p align="center"><b>CS student building software, from low-level C and assembly to Python, Java and AI.</b><br>📍 Kuala Lumpur, Malaysia</p>
+<a href="https://moody-rohy.github.io"><img src="assets/header.svg" width="100%" alt="Mohamed Dewidar, Computer Science student at APU in Kuala Lumpur, open to internships and freelance work"></a>
 
 <p align="center">
   <a href="https://moody-rohy.github.io"><img src="https://img.shields.io/badge/Portfolio-moody--rohy.github.io-4ade80?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
@@ -7,11 +6,32 @@
   <a href="mailto:moody.dewidar@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
-
 ### About me
 
-I'm a Computer Science student at Asia Pacific University (APU), graduating in 2028. I like turning ideas into working software, from a hospital system in C to an AI chatbot. I also have experience in markets and investing. I'm open to freelance work, internships and part-time developer roles.
+I'm a Computer Science student at Asia Pacific University (APU), graduating in 2028. I like turning ideas into working software, from a hospital system in C to AI apps that real students use. I also have experience in markets and investing. I'm open to internships, part-time developer roles and freelance work.
+
+> 💻 **Try the interactive version:** my [portfolio site](https://moody-rohy.github.io) has a working terminal. Type `help`, or press <kbd>Ctrl</kbd> + <kbd>K</kbd> to search it.
+
+### Featured projects
+
+<p align="center">
+  <a href="https://orderbot-phi.vercel.app"><img src="assets/card-orderbot.svg" width="49%" alt="OrderBot: Telegram ordering bot for Malaysian food shops with a live order board. Open the live demo"></a>
+  <a href="https://slidecram.vercel.app"><img src="assets/card-slidecram.svg" width="49%" alt="SlideCram: AI app that turns lecture slides into flashcards with RAG. Open the live app"></a>
+  <a href="https://barbershop-booking-sand.vercel.app"><img src="assets/card-booking.svg" width="49%" alt="Barbershop booking website with an owner admin panel. Open the live demo"></a>
+  <a href="https://moody-rohy.github.io/#projects"><img src="assets/card-hospital.svg" width="49%" alt="Hospital Management System in ANSI C, team project"></a>
+</p>
+
+<p align="center"><sub>Click a card to open the live app · Code: <a href="https://github.com/moody-rohy/orderbot">OrderBot</a> · <a href="https://github.com/moody-rohy/slidecram">SlideCram</a></sub></p>
+
+**More projects**
+
+| Project | What it is | Tech |
+|---|---|---|
+| FixIT AI Chatbot | Support chatbot mixing rule-based knowledge with OpenAI | Botpress · OpenAI |
+| Assembly Shape Generator | Team project: shape generator in x86-64 assembly | NASM |
+| SAP S/4HANA procurement cases | Materials Management processes for the Global Bike case company | SAP S/4HANA |
+| Systems Analysis & Design case study | Requirements analysis and system models for a retail business | UML |
+| [Portfolio site](https://github.com/moody-rohy/moody-rohy.github.io) | Interactive portfolio with a working terminal, built without frameworks | HTML · CSS · JS |
 
 ### Tech stack
 
@@ -46,29 +66,21 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 ![SAP S/4HANA](https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 ![Botpress](https://img.shields.io/badge/Botpress-6C47FF?style=flat-square&logoColor=white)
 
-### Featured projects
-
-| Project | What it is | Tech |
-|---|---|---|
-| [OrderBot](https://github.com/moody-rohy/orderbot) · [live](https://orderbot-phi.vercel.app) | Solo product: Telegram ordering bot for Malaysian food shops (EN/BM) with a live order dashboard, multi-tenant | Next.js · TypeScript · Supabase · Telegram |
-| [SlideCram](https://github.com/moody-rohy/slidecram) · [live](https://slidecram.vercel.app) | Solo AI app: lecture slides → exam flashcards with RAG over pgvector, spaced repetition, Anki/Quizlet export | Next.js · TypeScript · Gemini API · pgvector |
-| Barbershop booking website · [live demo](https://barbershop-booking-sand.vercel.app) | Online booking + owner admin panel for appointment businesses; Postgres blocks double bookings | Next.js · Supabase · Tailwind |
-| Hospital Management System | Team project. I built the Patient module: bookings, payments, complaints | C |
-| FixIT AI Chatbot | Support chatbot mixing rule-based knowledge with OpenAI | Botpress · OpenAI |
-| Assembly Shape Generator | Team project: shape generator in x86-64 assembly | NASM |
-| SAP S/4HANA procurement cases | Materials Management processes for the Global Bike case company | SAP S/4HANA |
-| Systems Analysis & Design case study | Requirements analysis and system models for a retail business | UML |
-| [Portfolio site](https://github.com/moody-rohy/moody-rohy.github.io) | This portfolio, responsive and framework-free | HTML · CSS · JS |
-
 ### Certifications
 
-Claude Academy (Anthropic), December 2026. Click a badge to verify it.
+17 Claude Academy (Anthropic) certifications, December 2026. Click a badge to verify it.
 
 <p>
   <a href="https://academy.claude.com/verify/e3272b215efcb320da6a2cab1f39ffbe"><img src="certifications/claude-code-101.png" width="180" alt="Claude Code 101"></a>
   <a href="https://academy.claude.com/verify/10ca9070615ceb56f2cbe2cd7aaeaf5c"><img src="certifications/claude-code-in-action.png" width="180" alt="Claude Code in action"></a>
   <a href="https://academy.claude.com/verify/ce720c88d48c117f88942a9ada3a8610"><img src="certifications/introduction-to-mcp.png" width="180" alt="Introduction to Model Context Protocol"></a>
   <a href="https://academy.claude.com/verify/56846edff1b970904fb7784625d15917"><img src="certifications/introduction-to-evals.png" width="180" alt="Introduction to evals"></a>
+</p>
+
+<details>
+<summary><b>Show all 17 certifications</b></summary>
+<br>
+<p>
   <a href="https://academy.claude.com/verify/6c26a23c0292269364bb66406425cbde"><img src="certifications/human-agent-teams.png" width="180" alt="Building effective human-agent teams"></a>
   <a href="https://academy.claude.com/verify/1372142e49f2594f16ae46a7c252d8fb"><img src="certifications/claude-platform-101.png" width="180" alt="Claude Platform 101"></a>
   <a href="https://academy.claude.com/verify/178c6afaeb6d969c15f29202b2e64e6a"><img src="certifications/tool-use-messages-api.png" width="180" alt="Tool use with the Messages API"></a>
@@ -96,17 +108,12 @@ Claude Academy (Anthropic), December 2026. Click a badge to verify it.
 - **AI Fluency for builders** and **AI capabilities and limitations**: where AI helps in software work and where it fails (hallucinations, knowledge cutoff, context limits)
 - **Introduction to Claude Cowork** and **Deploying Claude Enterprise with confidence**: agentic desktop work, and rolling Claude out to a company with roles, spend caps and connectors
 
-### GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=moody-rohy&show_icons=true&hide_border=true&theme=transparent&title_color=4ade80&icon_color=4ade80&text_color=8b949e" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moody-rohy&layout=compact&hide_border=true&theme=transparent&title_color=4ade80&text_color=8b949e" alt="Top languages">
-</p>
+</details>
 
 ### Currently
 
 - 📚 **Learning:** Java OOP, data analysis with Python, system & network administration, SAP ERP
 - 🔨 **Building:** [OrderBot](https://orderbot-phi.vercel.app), a chat ordering bot for local food shops, and [SlideCram](https://slidecram.vercel.app), an AI study tool
-- 💼 **Open to:** freelance and project-based work, internships, part-time developer roles
+- 💼 **Open to:** internships, part-time developer roles, freelance and project-based work
 
 <p align="center"><i>The quickest way to reach me is <a href="mailto:moody.dewidar@gmail.com">moody.dewidar@gmail.com</a>.</i></p>

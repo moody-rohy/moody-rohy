@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Barbershop Booking: Online booking and an owner admin panel. A PostgreSQL exclusion constraint makes double bookings impossible.">
+<style>
+  .run { stroke-dasharray: 120 1649; animation: run 6s linear infinite; animation-delay: -3.0s; }
+  @keyframes run { to { stroke-dashoffset: -1769; } }
+  .fade { opacity: 0; animation: up .7s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: 0.34s; }
+  @keyframes up { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+  @media (prefers-reduced-motion: reduce) { .run { animation: none; stroke-opacity: 0 } .fade { animation: none; opacity: 1 } }
+</style>
+<defs><radialGradient id="gbooking" cx="100%" cy="0%" r="75%"><stop offset="0" stop-color="#4ade80" stop-opacity=".14"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="#111827" stroke="#243047" stroke-width="2"/>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="url(#gbooking)"/>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="none" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" class="run"/>
+<g class="fade">
+  <path d="M34 38a4 4 0 0 1 4-4h11l5 5h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H38a4 4 0 0 1-4-4z" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="568" y="58" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#4ade80">Solo project · live demo</text>
+  <text x="32" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#e6ebf5">Barbershop Booking</text>
+  <text x="32" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9aa6bd">Online booking and an owner admin panel.</text><text x="32" y="154" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9aa6bd">A PostgreSQL exclusion constraint makes</text><text x="32" y="180" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9aa6bd">double bookings impossible.</text>
+  <rect x="32" y="222" width="81" height="30" rx="15" fill="#4ade80" fill-opacity=".1" stroke="#4ade80" stroke-opacity=".35"/><text x="73" y="242" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#e6ebf5">Next.js</text><rect x="123" y="222" width="90" height="30" rx="15" fill="#4ade80" fill-opacity=".1" stroke="#4ade80" stroke-opacity=".35"/><text x="168" y="242" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#e6ebf5">Supabase</text><rect x="223" y="222" width="106" height="30" rx="15" fill="#4ade80" fill-opacity=".1" stroke="#4ade80" stroke-opacity=".35"/><text x="276" y="242" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#e6ebf5">PostgreSQL</text><rect x="339" y="222" width="90" height="30" rx="15" fill="#4ade80" fill-opacity=".1" stroke="#4ade80" stroke-opacity=".35"/><text x="384" y="242" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#e6ebf5">Tailwind</text>
+</g>
+</svg>
