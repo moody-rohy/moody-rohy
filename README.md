@@ -76,6 +76,12 @@ Claude Academy (Anthropic), December 2026. Click a badge to verify it.
   <a href="https://academy.claude.com/verify/6bbac0c089010d448a053985b7faf9f1"><img src="certifications/building-with-the-claude-api.png" width="180" alt="Building with the Claude API"></a>
   <a href="https://academy.claude.com/verify/f4a98f2d7e46cb698445f49d357f0ede"><img src="certifications/claude-101.png" width="180" alt="Claude 101"></a>
   <a href="https://academy.claude.com/verify/78c633613efab8d168c83db388ac9318"><img src="certifications/ai-fluency-framework-foundations.png" width="180" alt="AI Fluency: Framework and foundations"></a>
+  <a href="https://academy.claude.com/verify/90b2c71da29ee5e181c3239dab86b5e7"><img src="certifications/ai-capabilities-and-limitations.png" width="180" alt="AI capabilities and limitations"></a>
+  <a href="https://academy.claude.com/verify/eeebcf3fc8ff32d042e44a0baca526f0"><img src="certifications/ai-fluency-for-builders.png" width="180" alt="AI Fluency for builders"></a>
+  <a href="https://academy.claude.com/verify/d58c230e130ed9abcc530d8d569fe89a"><img src="certifications/introduction-to-claude-cowork.png" width="180" alt="Introduction to Claude Cowork"></a>
+  <a href="https://academy.claude.com/verify/7490879be7c34c4409003f7b4e0108f7"><img src="certifications/claude-with-amazon-bedrock.png" width="180" alt="Claude with Amazon Bedrock"></a>
+  <a href="https://academy.claude.com/verify/294acfa1d28ab1998a26f92f7ceaabba"><img src="certifications/claude-on-google-cloud.png" width="180" alt="Claude on Google Cloud"></a>
+  <a href="https://academy.claude.com/verify/d713246b69e40de4f1235d9c50b3b2f0"><img src="certifications/deploying-claude-enterprise.png" width="180" alt="Deploying Claude Enterprise with confidence"></a>
 </p>
 
 - **Claude Code 101** and **Claude Code in action**: using Claude Code day to day, from setup to long unattended runs with hooks and CI
@@ -86,6 +92,9 @@ Claude Academy (Anthropic), December 2026. Click a badge to verify it.
 - **Tool use with the Messages API**: designing tools Claude calls reliably, strict schemas, streaming and cutting the cost of tool-heavy runs
 - **Model Context Protocol: Advanced topics**: sampling, roots, notifications and the stdio and StreamableHTTP transports
 - **Claude 101** and **AI Fluency: Framework and foundations**: using Claude well day to day, and the 4D framework for working with AI responsibly
+- **Claude with Amazon Bedrock** and **Claude on Google Cloud**: running Claude through AWS Bedrock and Vertex AI, including RAG with embeddings, BM25 and re-ranking
+- **AI Fluency for builders** and **AI capabilities and limitations**: where AI helps in software work and where it fails (hallucinations, knowledge cutoff, context limits)
+- **Introduction to Claude Cowork** and **Deploying Claude Enterprise with confidence**: agentic desktop work, and rolling Claude out to a company with roles, spend caps and connectors
 
 ### GitHub stats
 
