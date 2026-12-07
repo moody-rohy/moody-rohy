@@ -69,13 +69,14 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 
 ### Certifications
 
-18 Claude Academy (Anthropic) certifications, December 2026. Click a badge to verify it.
+18 Claude Academy (Anthropic) certifications and Google Cloud's Introduction to Generative AI, December 2026. Click a Claude badge to verify it.
 
 <p>
   <a href="https://academy.claude.com/verify/e3272b215efcb320da6a2cab1f39ffbe"><img src="certifications/claude-code-101.png" width="180" alt="Claude Code 101"></a>
   <a href="https://academy.claude.com/verify/10ca9070615ceb56f2cbe2cd7aaeaf5c"><img src="certifications/claude-code-in-action.png" width="180" alt="Claude Code in action"></a>
   <a href="https://academy.claude.com/verify/ce720c88d48c117f88942a9ada3a8610"><img src="certifications/introduction-to-mcp.png" width="180" alt="Introduction to Model Context Protocol"></a>
   <a href="https://academy.claude.com/verify/56846edff1b970904fb7784625d15917"><img src="certifications/introduction-to-evals.png" width="180" alt="Introduction to evals"></a>
+  <img src="certifications/google-intro-to-generative-ai.png" width="123" alt="Google Cloud: Introduction to Generative AI">
 </p>
 
 <details>
@@ -110,6 +111,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 - **AI Fluency for builders** and **AI capabilities and limitations**: where AI helps in software work and where it fails (hallucinations, knowledge cutoff, context limits)
 - **Introduction to Claude Cowork** and **Deploying Claude Enterprise with confidence**: agentic desktop work, and rolling Claude out to a company with roles, spend caps and connectors
 - **Introduction to Claude Tag**: working with Claude as a shared teammate in Slack channels, with channel memory, instructions and standing responsibilities
+- **Google Cloud: Introduction to Generative AI**: what generative AI is, how it differs from traditional ML, foundation models, hallucinations and prompting
 
 </details>
 
