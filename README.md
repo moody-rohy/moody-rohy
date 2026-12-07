@@ -4,7 +4,7 @@
   <a href="https://moody-rohy.github.io"><img src="https://img.shields.io/badge/Portfolio-moody--rohy.github.io-4ade80?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mohammed-dewidar-913038414"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:moody.dewidar@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="Mohamed_Dewidar_CV.pdf"><img src="https://img.shields.io/badge/CV-Download_PDF-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV"></a>
+  <a href="Mohamed_Dewidar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download_PDF-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download resume"></a>
 </p>
 
 ### About me
