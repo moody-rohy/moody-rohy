@@ -4,6 +4,7 @@
   <a href="https://moody-rohy.github.io"><img src="https://img.shields.io/badge/Portfolio-moody--rohy.github.io-4ade80?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mohammed-dewidar-913038414"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:moody.dewidar@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="Mohamed_Dewidar_CV.pdf"><img src="https://img.shields.io/badge/CV-Download_PDF-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV"></a>
 </p>
 
 ### About me
@@ -68,7 +69,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 
 ### Certifications
 
-17 Claude Academy (Anthropic) certifications, December 2026. Click a badge to verify it.
+18 Claude Academy (Anthropic) certifications, December 2026. Click a badge to verify it.
 
 <p>
   <a href="https://academy.claude.com/verify/e3272b215efcb320da6a2cab1f39ffbe"><img src="certifications/claude-code-101.png" width="180" alt="Claude Code 101"></a>
@@ -78,7 +79,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 </p>
 
 <details>
-<summary><b>Show all 17 certifications</b></summary>
+<summary><b>Show all 18 certifications</b></summary>
 <br>
 <p>
   <a href="https://academy.claude.com/verify/6c26a23c0292269364bb66406425cbde"><img src="certifications/human-agent-teams.png" width="180" alt="Building effective human-agent teams"></a>
@@ -94,6 +95,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
   <a href="https://academy.claude.com/verify/7490879be7c34c4409003f7b4e0108f7"><img src="certifications/claude-with-amazon-bedrock.png" width="180" alt="Claude with Amazon Bedrock"></a>
   <a href="https://academy.claude.com/verify/294acfa1d28ab1998a26f92f7ceaabba"><img src="certifications/claude-on-google-cloud.png" width="180" alt="Claude on Google Cloud"></a>
   <a href="https://academy.claude.com/verify/d713246b69e40de4f1235d9c50b3b2f0"><img src="certifications/deploying-claude-enterprise.png" width="180" alt="Deploying Claude Enterprise with confidence"></a>
+  <a href="https://academy.claude.com/verify/1cdfc94fc0599e2c83fb550b050828c5"><img src="certifications/introduction-to-claude-tag.png" width="180" alt="Introduction to Claude Tag"></a>
 </p>
 
 - **Claude Code 101** and **Claude Code in action**: using Claude Code day to day, from setup to long unattended runs with hooks and CI
@@ -107,6 +109,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 - **Claude with Amazon Bedrock** and **Claude on Google Cloud**: running Claude through AWS Bedrock and Vertex AI, including RAG with embeddings, BM25 and re-ranking
 - **AI Fluency for builders** and **AI capabilities and limitations**: where AI helps in software work and where it fails (hallucinations, knowledge cutoff, context limits)
 - **Introduction to Claude Cowork** and **Deploying Claude Enterprise with confidence**: agentic desktop work, and rolling Claude out to a company with roles, spend caps and connectors
+- **Introduction to Claude Tag**: working with Claude as a shared teammate in Slack channels, with channel memory, instructions and standing responsibilities
 
 </details>
 
