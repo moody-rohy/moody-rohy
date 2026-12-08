@@ -69,7 +69,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 
 ### Certifications
 
-18 Claude Academy (Anthropic) certifications and Google Cloud's Introduction to Generative AI, December 2026. Click a Claude badge to verify it.
+18 Claude Academy (Anthropic) certifications and 7 Google Cloud generative AI badges, December 2026. Click a Claude badge to verify it.
 
 <p>
   <a href="https://academy.claude.com/verify/e3272b215efcb320da6a2cab1f39ffbe"><img src="certifications/claude-code-101.png" width="180" alt="Claude Code 101"></a>
@@ -80,7 +80,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 </p>
 
 <details>
-<summary><b>Show all 18 certifications</b></summary>
+<summary><b>Show all 25 certifications</b></summary>
 <br>
 <p>
   <a href="https://academy.claude.com/verify/6c26a23c0292269364bb66406425cbde"><img src="certifications/human-agent-teams.png" width="180" alt="Building effective human-agent teams"></a>
@@ -98,6 +98,14 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
   <a href="https://academy.claude.com/verify/d713246b69e40de4f1235d9c50b3b2f0"><img src="certifications/deploying-claude-enterprise.png" width="180" alt="Deploying Claude Enterprise with confidence"></a>
   <a href="https://academy.claude.com/verify/1cdfc94fc0599e2c83fb550b050828c5"><img src="certifications/introduction-to-claude-tag.png" width="180" alt="Introduction to Claude Tag"></a>
 </p>
+<p>
+  <img src="certifications/google-intro-to-llms.png" width="135" alt="Google Cloud: Introduction to Large Language Models">
+  <img src="certifications/google-transformer-bert.png" width="135" alt="Google Cloud: Transformer Models and BERT Model">
+  <img src="certifications/google-attention-mechanism.png" width="135" alt="Google Cloud: Attention Mechanism">
+  <img src="certifications/google-encoder-decoder.png" width="135" alt="Google Cloud: Encoder-Decoder Architecture">
+  <img src="certifications/google-image-generation.png" width="135" alt="Google Cloud: Introduction to Image Generation">
+  <img src="certifications/google-responsible-ai.png" width="135" alt="Google Cloud: Responsible AI, Applying AI Principles">
+</p>
 
 - **Claude Code 101** and **Claude Code in action**: using Claude Code day to day, from setup to long unattended runs with hooks and CI
 - **Introduction to Model Context Protocol**: building MCP servers and clients in Python
@@ -112,6 +120,9 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 - **Introduction to Claude Cowork** and **Deploying Claude Enterprise with confidence**: agentic desktop work, and rolling Claude out to a company with roles, spend caps and connectors
 - **Introduction to Claude Tag**: working with Claude as a shared teammate in Slack channels, with channel memory, instructions and standing responsibilities
 - **Google Cloud: Introduction to Generative AI**: what generative AI is, how it differs from traditional ML, foundation models, hallucinations and prompting
+- **Google Cloud: Introduction to Large Language Models**, **Transformer Models and BERT**, **Attention Mechanism** and **Encoder-Decoder Architecture**: how LLMs work under the hood, from self-attention and token/position embeddings to BERT fine-tuning and beam search
+- **Google Cloud: Introduction to Image Generation**: diffusion models, forward and reverse diffusion, and how they compare to GANs and VAEs
+- **Google Cloud: Responsible AI, Applying AI Principles**: how Google operationalises its AI principles, issue spotting and review processes for AI projects
 
 </details>
 
