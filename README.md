@@ -69,7 +69,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 
 ### Certifications
 
-18 Claude Academy (Anthropic) certifications and 7 Google Cloud generative AI badges, December 2026. Click a Claude badge to verify it.
+18 Claude Academy (Anthropic) certifications and 14 Google Cloud badges (incl. the full Cloud Digital Leader path), December 2026. Click a Claude badge to verify it.
 
 <p>
   <a href="https://academy.claude.com/verify/e3272b215efcb320da6a2cab1f39ffbe"><img src="certifications/claude-code-101.png" width="180" alt="Claude Code 101"></a>
@@ -80,7 +80,7 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 </p>
 
 <details>
-<summary><b>Show all 25 certifications</b></summary>
+<summary><b>Show all 32 certifications</b></summary>
 <br>
 <p>
   <a href="https://academy.claude.com/verify/6c26a23c0292269364bb66406425cbde"><img src="certifications/human-agent-teams.png" width="180" alt="Building effective human-agent teams"></a>
@@ -105,6 +105,15 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
   <img src="certifications/google-encoder-decoder.png" width="135" alt="Google Cloud: Encoder-Decoder Architecture">
   <img src="certifications/google-image-generation.png" width="135" alt="Google Cloud: Introduction to Image Generation">
   <img src="certifications/google-responsible-ai.png" width="135" alt="Google Cloud: Responsible AI, Applying AI Principles">
+  <img src="certifications/google-image-captioning.png" width="135" alt="Google Cloud: Create Image Captioning Models">
+</p>
+<p>
+  <img src="certifications/google-cdl-digital-transformation.png" width="135" alt="Google Cloud: Digital Transformation with Google Cloud">
+  <img src="certifications/google-cdl-data-transformation.png" width="135" alt="Google Cloud: Exploring Data Transformation with Google Cloud">
+  <img src="certifications/google-cdl-innovating-ai.png" width="135" alt="Google Cloud: Innovating with Google Cloud Artificial Intelligence">
+  <img src="certifications/google-cdl-modernize-infrastructure.png" width="135" alt="Google Cloud: Modernize Infrastructure and Applications with Google Cloud">
+  <img src="certifications/google-cdl-trust-security.png" width="135" alt="Google Cloud: Trust and Security with Google Cloud">
+  <img src="certifications/google-cdl-scaling-operations.png" width="135" alt="Google Cloud: Scaling with Google Cloud Operations">
 </p>
 
 - **Claude Code 101** and **Claude Code in action**: using Claude Code day to day, from setup to long unattended runs with hooks and CI
@@ -121,6 +130,8 @@ I'm a Computer Science student at Asia Pacific University (APU), graduating in 2
 - **Introduction to Claude Tag**: working with Claude as a shared teammate in Slack channels, with channel memory, instructions and standing responsibilities
 - **Google Cloud: Introduction to Generative AI**: what generative AI is, how it differs from traditional ML, foundation models, hallucinations and prompting
 - **Google Cloud: Introduction to Large Language Models**, **Transformer Models and BERT**, **Attention Mechanism** and **Encoder-Decoder Architecture**: how LLMs work under the hood, from self-attention and token/position embeddings to BERT fine-tuning and beam search
+- **Google Cloud Digital Leader learning path (6 courses)**: cloud service models, data lakes and warehouses (BigQuery, Bigtable, Pub/Sub, Dataflow), AI/ML on Google Cloud, containers and serverless (GKE, Cloud Run), zero-trust security and IAM, and SRE practices like SLOs and monitoring
+- **Google Cloud: Create Image Captioning Models**: encoder-decoder models with attention for generating captions from images
 - **Google Cloud: Introduction to Image Generation**: diffusion models, forward and reverse diffusion, and how they compare to GANs and VAEs
 - **Google Cloud: Responsible AI, Applying AI Principles**: how Google operationalises its AI principles, issue spotting and review processes for AI projects
 
